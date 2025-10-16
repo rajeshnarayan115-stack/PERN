@@ -1,0 +1,35 @@
+{
+  "name": "pern-todo-app",
+  "version": "1.0.0",
+  "description": "A full-stack todo application built with PostgreSQL, Express.js, React, and Node.js",
+  "main": "index.js",
+  "scripts": {
+    "start": "./start.sh",
+    "dev": "concurrently \"npm run dev:backend\" \"npm run dev:frontend\"",
+    "dev:backend": "cd backend && npm run dev",
+    "dev:frontend": "cd frontend && npm start",
+    "install:all": "npm install && cd backend && npm install && cd ../frontend && npm install",
+    "build": "cd frontend && npm run build",
+    "test": "cd backend && npm test && cd ../frontend && npm test",
+    "setup-db": "cd backend && node scripts/setup-db.js"
+  },
+  "keywords": [
+    "todo",
+    "pern",
+    "postgresql",
+    "express",
+    "react",
+    "nodejs",
+    "typescript",
+    "fullstack"
+  ],
+  "author": "PERN Todo App",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  },
+  "engines": {
+    "node": ">=14.0.0",
+    "npm": ">=6.0.0"
+  }
+}
